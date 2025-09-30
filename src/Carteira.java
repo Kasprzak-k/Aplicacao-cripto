@@ -1,15 +1,14 @@
-import java.util.ArrayList;
 
 public class Carteira {
-    private ArrayList<Transacao> transacoes;
     private double saldo;
+    /*
+     TODO Alguma forma de armazenar as informaçoes de ativos que o usuario possui (Provavelmente map para armazenar pares de valores com keys)
+     TODO Lista com o historico (informaçoes que viram através da classe GerenciadorDeCarteira)
+    */
 
-    public Carteira(ArrayList<Transacao> transacoes, double saldo) {
-        this.transacoes = new ArrayList<>();
+    public Carteira(double saldo) {
         this.saldo = saldo;
     }
-
-    // Quando eu fizer a transaçao, eu crio e add na arraylist
 
 
 }
